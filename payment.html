@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sanskriti Boutique</title>
+    <link rel="shortcut icon" href="./favicon/favicon.ico" type="image/x-icon">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/payment.css" />
+  </head>
+  <body>
+    <header>
+      <!-- navbar -->
+      <div class="navbar" id="navbar">
+        <div class="container">
+          <nav>
+            <div class="menu">
+              <a class="nav-brand" href="#"
+                ><img src="./assets/logo.png" alt="logo"
+              /></a>
+              <div class="nav-links">
+                <ul class="item_1">
+                  <li><a  href="./home.html">Home</a></li>
+                  <li><a href="./home.html#nav_collection">Collections</a></li>
+                  <li><a href="home.html#nav_w-new">What's New</a></li>
+                  <li><a href="./journal.html">Journal</a></li>
+                  <li><a href="./about.html">About Us</a></li>
+                </ul>
+              </div>
+              <div class="nav-icon">
+                <ul class="item_2">
+                  <li>
+                    <a href="#"><i class="fa-brands fa-sistrix"></i></a>
+                  </li>
+                  <li>
+                    <a href="#"><i class="fa-regular fa-heart"></i></a>
+                  </li>
+                  <li>
+                    <a href="./index.html"
+                      ><i class="fa-regular fa-user"></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a href="/cart.html"
+                      ><i class="active fa-solid fa-bag-shopping"></i
+                    ></a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="toggler" id="toggler">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="section-detail">
+        <div class="container">
+          <div class="sd-head">
+            <div class="row">
+              <div class="col col-25 col-xs-100 ft-mb-xs">
+                <a href="./shipping.html"
+                  ><i class="fa-solid fa-angle-left"></i> Back</a
+                >
+              </div>
+              <div class="col col-25 col-xs-100 ft-mb-xs"><p>1.Cart</p></div>
+              <div class="col col-25 col-xs-100 ft-mb-xs">
+                <p>2.Shipping</p>
+              </div>
+              <div class="col col-25 col-xs-100 ft-mb-xs"><p>3.Payment</p></div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col col-70 col-md-50 col-xs-100">
+              <p class="form-head"><b>Billing Details </b></p>
+              <form id="paymentForm" action="./paymentSuccess.html">
+                <div class="payment-box">
+                  <input type="checkbox" name="py1" id="py1" />
+                  <div class="py-icon">
+                    <img src="./assets/py1.png" alt="icon" />
+                  </div>
+                  <label for="py1">Paypal</label>
+                </div>
+                <div class="payment-box">
+                  <input type="checkbox" name="py2" id="py2" />
+                  <div class="py-icon">
+                    <img src="./assets/py2.png" alt="icon" />
+                  </div>
+                  <label for="py2">**** **** **** 2487</label>
+                </div>
+                <div class="payment-box">
+                  <input type="checkbox" name="py3" id="py3" />
+                  <div class="py-icon">
+                    <img src="./assets/py3.png" alt="icon" />
+                  </div>
+                  <label for="py3">Google Pay </label>
+                </div>
+                <div class="payment-box">
+                  <input type="checkbox" name="py4" id="py4" />
+                  <div class="py-icon">
+                    <img src="./assets/py4.png" alt="icon" />
+                  </div>
+                  <label for="py4">Cash On Delivery </label>
+                </div>
+                <div class="payment-box pb-last">
+                  <input type="checkbox" name="py5" id="py5" checked/>
+                  <div class="py-icon">
+                    <img src="./assets/py5.png" alt="icon" />
+                  </div>
+                  <label for="py5">Add Credit Card / Debit Card</label>
+                </div>
+                <div class="card-detail-box">
+                    <label for="fname">Card Holder’s Name*</label>
+                  <input type="text" name="fname" id="fname" placeholder="Ex.John">
+                  <p class="error" id="nameError"></p>
+                  <label for="c-num">Card Number*</label>
+                  <input type="number" name="c-num" id="c-num" placeholder="Ex. 1234 5678 8765 4321">
+                  <p class="error" id="numberError"></p>
+                  <div class="form-other">
+                        <div class="date">
+                            <label for="date">Expiry Date*</label>
+                            <input type="date" name="date" id="date" placeholder="09/26">
+                            <p class="error" id="dateError"></p>
+                        </div>
+                        <div class="cvv">
+                            <label for="cvv">CVV*</label>
+                            <input type="text" name="cvv" id="cvv" placeholder="999">
+                            <p class="error" id="cvvError"></p>
+                        </div>
+                    </div>
+                </div>
+                <input type="checkbox" name="save" id="save" />
+                <label for="save">Save card for reference</label>
+                <div class="form-btn">
+                    <button class="add cd-btn">Add Card</button>
+                    <input type="submit"class="p-btn" value="Place Order">
+                </div>
+              </form>
+            </div>
+            <div class="col col-30 col-md-50 col-xs-100">
+              <div class="od-box">
+                <p class="od-head"><b>Order Summary </b></p>
+                <div class="item">
+                  <p class="light"><b>Items</b></p>
+                  <p class="dark"><b>2</b></p>
+                </div>
+                <div class="item">
+                  <p class="light"><b>Shipping</b></p>
+                  <p class="dark"><b>Free</b></p>
+                </div>
+                <div class="item">
+                  <p class="light"><b>Taxes</b></p>
+                  <p class="dark"><b>₹ 0</b></p>
+                </div>
+                <div class="item">
+                  <p class="light"><b>Cuppon Discount</b></p>
+                  <p class="dark"><b>(-) ₹ 10,000</b></p>
+                </div>
+                <div class="item subtotal">
+                  <p class="light"><b>Subtotal</b></p>
+                  <p class="dark"><b>₹ 3,13,500</b></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- footer -->
+    <footer class="ft">
+      <div class="container">
+        <div class="row">
+          <div class="col col-40 col-md-100 ft-md-m">
+            <a class="nav-brand" href="#"
+              ><img src="./assets/logo.png" alt="logo"
+            /></a>
+            <p class="ft-head ft-para-20">
+              <i>Timeless craftsmanship.Unforgettable celebrations.</i>
+            </p>
+            <div class="pattern">
+              <img src="./assets/pattern.png" alt="pattern" />
+            </div>
+            <p class="ft-para">
+              Sanskriti is where heritage artistry meets contemporary elegance —
+              thoughtfully crafted for weddings, festivities, and moments that
+              deserve timeless beauty.
+            </p>
+          </div>
+          <div class="col col-15 col-md-25 col-sm-50 col-xs-100 ft-mb-xs">
+            <ul class="ft-list">
+              <li><a href="./home.html">Home</a></li>
+              <li><a href="./journal.html">Journal</a></li>
+              <li><a href="./about.html">About Us</a></li>
+            </ul>
+          </div>
+          <div class="col col-15 col-md-25 col-sm-50 col-xs-100 ft-mb-xs">
+            <ul class="ft-list">
+              <p class="ft-list-head">Collections</p>
+              <li><a href="#">Bridal Couture</a></li>
+              <li><a href="#">Festive Edit</a></li>
+              <li><a href="#">Bespoke Atelier</a></li>
+              <li><a href="#">Occasion Wear</a></li>
+              <li><a href="#">Heritage Weaves</a></li>
+              <li><a href="#">New Arrivals</a></li>
+              <li><a href="#">Signature Sarees</a></li>
+            </ul>
+          </div>
+          <div class="col col-15 col-md-25 col-sm-50 col-xs-100 ft-mb-xs">
+            <ul class="ft-list">
+              <p class="ft-list-head">Customer Care</p>
+              <li><a href="#">Craftsmanship</a></li>
+              <li><a href="#">Client Journals</a></li>
+              <li><a href="#">Care Guide</a></li>
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Shipping & Delivery</a></li>
+              <li><a href="#">Returns & Exchange</a></li>
+            </ul>
+          </div>
+          <div class="col col-15 col-md-25 col-sm-50 col-xs-100 ft-mb-xs">
+            <div class="pattern">
+              <img src="./assets/pattern.png" alt="pattern" />
+            </div>
+            <ul class="ft-list">
+              <p class="ft-list-head">Sanskriti Boutique</p>
+              <li>
+                <i class="ft-icon fa-solid fa-location-dot"></i>
+                <p>
+                  Sanskriti Boutique DLF Emporio, Vasant Kunj New Delhi — 110070
+                </p>
+              </li>
+              <li>
+                <i class="ft-icon fa-solid fa-phone"></i>
+                <p>+91 11 4100 5678</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col">
+            <ul class="ft-socials">
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Pinterest</a></li>
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">YouTube</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./js/payment.js"></script>
+  </body>
+</html>

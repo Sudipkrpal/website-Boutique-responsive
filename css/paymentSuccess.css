@@ -1,0 +1,110 @@
+* {
+  margin: 0; 
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: font_1;
+  src: url("../font/AvenirLTStd-Light.otf");
+}
+@font-face {
+  font-family: font_2;
+  src: url("../font/Begum-Reg.itemsar.otf");
+}
+:root {
+  --primary-btn-col: #8c5e47;
+  --card-btn-col: #ad8662;
+}
+
+/* common element */
+
+a {
+  display: inline-block;
+  text-decoration: none;
+}
+
+p {
+  font-size: 18px;
+  font-family: "font_1";
+}
+.container {
+  max-width: 1800px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.p-btn {
+  font-family: "font_1";
+  padding: 15px 30px;
+  font-size: 15px;
+  color: white;
+  background-color: var(--primary-btn-col);
+  transition: 0.4s ease;
+}
+.p-btn:hover {
+  color: white;
+  background-color: rgb(35, 14, 2);
+}
+/* payment success */
+.payment-success{
+    height: 100vh;
+    background-image: url('../assets/cart-bn.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(255, 255, 255, 0.364);
+    background-blend-mode:lighten;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.message-box{
+    margin: 0 auto;
+    padding: 40px;
+    background-color: white;
+    max-width: 550px;
+    text-align: center;
+    box-shadow: 0 0 20px 5px var(--primary-btn-col);
+}
+.icon{
+    font-size: 50px;
+    margin-bottom: 16px;
+    color: green;
+}
+.p-head{
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--primary-btn-col);
+    margin-bottom: 16px;
+}
+.p-small{
+    color: var(--card-btn-col);
+    margin-bottom: 16px;
+}
+@media screen and (max-width: 575px) {
+ 
+  
+  p {
+    font-size: 16px;
+  }
+  
+}
+/* smallest */
+@media screen and (max-width: 320px) {
+  
+  
+  
+  a{
+    font-size: 14px;
+  }
+  p {
+    font-size: 14px;
+  }
+  
+  .p-btn{
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+}
